@@ -1,0 +1,8 @@
+- insert:
+    - id: mcu-studio
+      name: 'dsh-mcu-studio'
+      config:
+        openocdPath: ''
+        adapterSpeedKHz: 0
+        maxAdapterSpeedKHz: 50000
+        idleReleaseSeconds: 300

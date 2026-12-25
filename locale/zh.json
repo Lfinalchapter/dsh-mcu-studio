@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "MCU 烧录调试",
+    "description": "在 DSH 会话的“烧录调试”页里通过本机 OpenOCD 0.12 与 DAPLink/CMSIS-DAP 探针连接 MCU：默认自动识别 STM32 目标（SWD 读取 CPUID/DBGMCU ID 并匹配脚本，也支持手动选择），适配器速度默认从可配置上限（默认 50 MHz）逐级回退，自动选择通过回读校验的最高速度，适配不同型号探针，也可手动指定；查看探针/目标状态、寄存器与真实 Flash 存储体及扇区图，上传 ELF/HEX/BIN，按计划确认后烧录并校验、擦除所选扇区或全片擦除，读取/写入内存，控制内核并查看操作日志。首版不写 Option Bytes / RDP、不做源码断点；需要 OpenOCD 0.12 和 DAPLink；所有操作均在本机完成。",
+    "detail": "docs/DETAIL.md"
+  }
+}

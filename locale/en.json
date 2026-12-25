@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "MCU Flash & Debug",
+    "description": "A local DAPLink/CMSIS-DAP workbench in the “烧录调试” (Flash & Debug) session view: connect through OpenOCD 0.12 and auto-identify STM32 targets by reading CPUID/DBGMCU over SWD (manual target selection remains available). Adapter speed is speed-first and probe-agnostic: start at a configurable ceiling (default 50 MHz, up to 100 MHz), step down until the highest candidate passes connection and readback checks, and allow manual override. Inspect the probe, target, core registers, and the real Flash banks/sector map; upload ELF/HEX/BIN firmware; review a generated plan and confirm before programming with verification, erasing selected sectors or the whole chip, reading/writing memory, and controlling the core, with operation progress and logs. v1 does not write Option Bytes/RDP and has no source-level breakpoints; OpenOCD 0.12 and a DAPLink probe are required; everything runs locally.",
+    "detail": "docs/DETAIL.md"
+  }
+}

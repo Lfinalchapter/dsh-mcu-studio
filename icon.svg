@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="MCU 烧录调试">
+  <title>MCU 烧录调试</title>
+  <rect x="1.5" y="1.5" width="45" height="45" rx="11" fill="#0E6F73"/>
+  <g stroke="#F2FAFA" stroke-width="2.2" stroke-linecap="round">
+    <path d="M18 8.8v4.6M24 8.8v4.6M30 8.8v4.6"/>
+    <path d="M18 34.6v4.6M24 34.6v4.6M30 34.6v4.6"/>
+    <path d="M8.8 18h4.6M8.8 24h4.6M8.8 30h4.6"/>
+    <path d="M34.6 18h4.6M34.6 24h4.6M34.6 30h4.6"/>
+  </g>
+  <rect x="13" y="13" width="22" height="22" rx="4.5" fill="none" stroke="#F2FAFA" stroke-width="2.6"/>
+  <path d="M16.4 24.4h3.7l1.9-4.2 3 8 2-3.8h3.9" fill="none" stroke="#F2FAFA" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

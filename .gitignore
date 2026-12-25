@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build/package artifacts that are not deliverables
+*.tgz
+coverage/
+.nyc_output/
+
+# Local scratch, logs and editor/OS files
+.ui-review/
+.ui-check/
+.root-ui/
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local environment/secret files
+.env
+.env.*
+!.env.example

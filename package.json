@@ -1,0 +1,68 @@
+{
+  "name": "dsh-mcu-studio",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "A local-first DAPLink/CMSIS-DAP workbench for DeepSeek Harness: auto-identify STM32 targets and adapter speed, program and verify firmware, inspect or write memory, and control an MCU core from a native session view.",
+  "license": "MIT",
+  "homepage": "https://github.com/Lfinalchapter/dsh-mcu-studio#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Lfinalchapter/dsh-mcu-studio.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Lfinalchapter/dsh-mcu-studio/issues"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.5",
+    "node": ">=20"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "daplink",
+    "cmsis-dap",
+    "openocd",
+    "stm32",
+    "mcu",
+    "debugger",
+    "flash"
+  ],
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./dist/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "dist",
+    "locale",
+    "docs",
+    "icon.svg",
+    "cordis.patch.yml",
+    "CONTRIBUTING.md",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "build:client": "node client/build.mjs",
+    "prepublishOnly": "npm test"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}
